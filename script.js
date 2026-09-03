@@ -1,9 +1,24 @@
-// Custom Cursor Logic
+// Keyboard navigation detection
+let isKeyboardNav = false;
+
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Tab') {
+        isKeyboardNav = true;
+        document.body.classList.add('keyboard-nav');
+    }
+});
+
+document.addEventListener('mousedown', () => {
+    isKeyboardNav = false;
+    document.body.classList.remove('keyboard-nav');
+});
+
+// Custom Cursor Logic - Only for desktop with mouse
 const cursor = document.querySelector('.custom-cursor');
 const follower = document.querySelector('.cursor-follower');
 const hoverElements = document.querySelectorAll('a, .btn, .glass-card, .tag, .project-card, .gallery-item');
 
-if (window.innerWidth > 900) {
+if (window.innerWidth > 900 && !isKeyboardNav) {
     document.addEventListener('mousemove', (e) => {
         cursor.style.left = e.clientX + 'px';
         cursor.style.top = e.clientY + 'px';
@@ -17,6 +32,37 @@ if (window.innerWidth > 900) {
     hoverElements.forEach(el => {
         el.addEventListener('mouseenter', () => follower.classList.add('hovered'));
         el.addEventListener('mouseleave', () => follower.classList.remove('hovered'));
+    });
+}
+
+// Hamburger Menu Toggle
+const hamburger = document.querySelector('.hamburger');
+const navLinks = document.querySelector('.nav-links');
+
+if (hamburger) {
+    hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        navLinks.classList.toggle('active');
+        hamburger.setAttribute('aria-expanded', hamburger.classList.contains('active'));
+    });
+
+    // Close menu when a link is clicked
+    navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            hamburger.setAttribute('aria-expanded', 'false');
+        });
+    });
+
+    // Close menu on escape key
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && navLinks.classList.contains('active')) {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            hamburger.setAttribute('aria-expanded', 'false');
+            hamburger.focus();
+        }
     });
 }
 
