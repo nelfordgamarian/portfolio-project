@@ -1,4 +1,4 @@
-i<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -9,7 +9,7 @@ i<!DOCTYPE html>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@700;900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
@@ -20,13 +20,17 @@ i<!DOCTYPE html>
     <div class="cursor-follower"></div>
 
     <nav class="glass-nav" role="navigation" aria-label="Main navigation">
-        <div class="logo">GAMANEL</div>
+        <a class="logo" href="#home" aria-label="Nelford Gamarian home">
+            <span class="logo-mark" aria-hidden="true">&lt;/&gt;</span>
+            <span>Nelford <strong>Gamarian</strong></span>
+        </a>
         <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
             <span class="hamburger-line"></span>
             <span class="hamburger-line"></span>
             <span class="hamburger-line"></span>
         </button>
         <ul class="nav-links" id="nav-links">
+            <li><a href="#home" aria-current="page">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#experience">Experience</a></li>
@@ -41,7 +45,7 @@ i<!DOCTYPE html>
         <div class="hero-left">
             <h4 class="hero-tag">AI/ML ENGINEER IN THE MAKING</h4>
             <div class="glow-border">
-                <h1 class="hero-title serif-title animated-text">Hello, I'm Nelford Gamarian</h1>
+                <h1 class="hero-title serif-title animated-text">Hello, I'm<br>Nelford <span class="hero-name-accent">Gamarian</span></h1>
             </div>
             <p class="hero-desc">I'm a Computer Science student specializing in AI & Machine Learning at Manav Rachna University. I build practical software, machine learning projects, and creative technology solutions while continuously exploring new ideas in AI.</p>
             <div class="hero-btns">
@@ -49,7 +53,7 @@ i<!DOCTYPE html>
                 <a href="#projects" class="btn flat-btn outline-btn animate-btn">Projects</a>
                 <a href="#skills" class="btn flat-btn outline-btn animate-btn">Skills</a>
                 <a href="https://in.linkedin.com/in/nelford-gamarian-769932377" target="_blank"
-                    rel="noopener noreferrer" class="btn flat-btn outline-btn animate-btn">LinkedIn</a>
+                    rel="noopener noreferrer" class="btn flat-btn outline-btn animate-btn linkedin-orbit">LinkedIn</a>
             </div>
             <div class="resume-section">
                 <h5 class="resume-label">My Resume</h5>
@@ -63,8 +67,9 @@ i<!DOCTYPE html>
         </div>
         <div class="hero-right">
             <div class="curve-bg"></div>
+            <div class="hero-planet" aria-hidden="true"></div>
             <div class="profile-container">
-                <img src="assets/profile-pic.jpeg" alt="Nelford Gamarian - AI Researcher and Creative Technologist" class="hero-portrait" loading="lazy">
+                <img src="assets/profile-cutout.png" alt="Nelford Gamarian - AI Researcher and Creative Technologist" class="hero-portrait" loading="lazy">
                 <p class="profile-skills">Python · Java · SQL · Pandas · NumPy · Scikit-learn · Git · GitHub</p>
             </div>
         </div>
@@ -93,7 +98,7 @@ i<!DOCTYPE html>
                     </div>
                     <div class="story-right">
                         <div class="profile-showcase">
-                            <img src="assets/profile-pic.jpeg" alt="Nelford Gamarian - Professional portrait" class="about-profile-img" loading="lazy">
+                            <img src="assets/profile-cutout.png" alt="Nelford Gamarian - Professional portrait" class="about-profile-img" loading="lazy">
                         </div>
                     </div>
                 </div>
@@ -315,17 +320,21 @@ i<!DOCTYPE html>
     <section id="projects" class="studio-section split-layout" style="border-top: none;">
         <div class="studio-left">
             <h4 class="hero-tag">INNOVATIONS</h4>
-            <h2 class="serif-title">Next-Gen<br>Projects</h2>
-            <p class="hero-desc">From the <strong>Self-Dripping System</strong> to the <strong>Future Vision</strong>
-                remote-area text network.<br><br>My projects merge rigorous AI research with practical automation,
-                designed to reduce labor and push technological boundaries.</p>
+            <h2 class="serif-title">Object<br>Detection</h2>
+            <p class="hero-desc">A real-time <strong>object detection</strong> project that identifies and tracks objects
+                in video footage.<br><br>This project demonstrates computer vision and AI applied to practical
+                visual recognition tasks.</p>
             <div class="hero-btns">
                 <a href="#" class="btn flat-btn yellow-btn">View All Projects</a>
             </div>
         </div>
         <div class="studio-right">
             <div class="curve-bg"></div>
-            <img src="assets/project.jpeg" alt="Project showcase demonstrating self-dripping system and future vision innovations" class="studio-portrait" loading="lazy">
+            <video class="studio-portrait" controls autoplay muted loop playsinline preload="auto"
+                aria-label="Object detection video demonstration">
+                <source src="assets/object-detection.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
         </div>
     </section>
 
