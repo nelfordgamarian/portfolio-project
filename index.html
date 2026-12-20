@@ -42,6 +42,7 @@
     </nav>
 
     <header class="hero split-layout" id="home">
+        <div class="home-background" aria-hidden="true"></div>
         <div class="hero-left">
             <h4 class="hero-tag">AI/ML ENGINEER IN THE MAKING</h4>
             <div class="glow-border">
@@ -50,7 +51,6 @@
             <p class="hero-desc">I'm a Computer Science student specializing in AI & Machine Learning at Manav Rachna University. I build practical software, machine learning projects, and creative technology solutions while continuously exploring new ideas in AI.</p>
             <div class="hero-btns">
                 <a href="#projects" class="btn flat-btn yellow-btn animate-btn">View Projects</a>
-                <a href="#projects" class="btn flat-btn outline-btn animate-btn">Projects</a>
                 <a href="#skills" class="btn flat-btn outline-btn animate-btn">Skills</a>
                 <a href="https://in.linkedin.com/in/nelford-gamarian-769932377" target="_blank"
                     rel="noopener noreferrer" class="btn flat-btn outline-btn animate-btn linkedin-orbit">LinkedIn</a>
@@ -90,34 +90,172 @@
             <div class="container">
                 <div class="story-grid">
                     <div class="story-left">
+                        <p class="story-eyebrow"><span>Personal journey</span><span class="story-eyebrow-rule" aria-hidden="true"></span> Zimbabwe <i class="fa-solid fa-arrow-right" aria-hidden="true"></i> India</p>
                         <h2 class="about-section-title">MY STORY</h2>
-                        <p>My journey from Zimbabwe to India has shaped the way I see technology — not just as a tool, but as a way to solve real problems.</p>
-                        <p>I am currently pursuing a B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning at Manav Rachna University.</p>
-                        <p>My interests include artificial intelligence, machine learning, software development, automation and creative technology. I enjoy turning ideas into practical projects and continuously improving my technical skills.</p>
-                        <p>My long-term goal is to contribute to meaningful AI research and develop technologies that can create practical real-world impact.</p>
+                        <p class="story-lead">I’m Nelford Gamarian, a computer science student from Zimbabwe, now pursuing a B.Tech in Computer Science and Engineering at Manav Rachna University in India, specializing in Artificial Intelligence and Machine Learning.</p>
+                        <p>My academic journey began at MNB College, where I completed nine O Level subjects and A Level Science with 18 points. A full scholarship gave me the opportunity to continue my higher education in India.</p>
+                        <p>Moving from Zimbabwe to India has shaped both my personal and academic growth. New experiences and perspectives continue to broaden how I learn, adapt and imagine what technology can make possible.</p>
+                        <p>I’m passionate about AI, machine learning, software development, programming and emerging technologies. I enjoy turning ideas into practical solutions, and I hope to become an AI/ML engineer contributing to innovations that address real-world challenges.</p>
                     </div>
                     <div class="story-right">
-                        <div class="profile-showcase">
-                            <img src="assets/profile-cutout.png" alt="Nelford Gamarian - Professional portrait" class="about-profile-img" loading="lazy">
+                        <div class="story-map-card glass-card">
+                            <div class="story-map-heading">
+                                <span class="story-map-kicker"><i class="fa-solid fa-route" aria-hidden="true"></i> A journey across continents</span>
+                                <span class="story-map-index">01 <span>/</span> 02</span>
+                            </div>
+                            <div class="story-map-wrap">
+                                <svg class="story-map" viewBox="260 90 420 250" role="img" aria-labelledby="story-map-title story-map-description">
+                                    <title id="story-map-title">Journey from Zimbabwe to India</title>
+                                    <desc id="story-map-description">An animated glowing route connects Zimbabwe in southern Africa to India in South Asia.</desc>
+                                    <defs>
+                                        <filter id="story-route-blur" x="-50%" y="-50%" width="200%" height="200%">
+                                            <feGaussianBlur stdDeviation="5"></feGaussianBlur>
+                                        </filter>
+                                    </defs>
+                                    <path class="story-route-halo" d="M 414 238 C 440 192, 472 144, 514 139" filter="url(#story-route-blur)"></path>
+                                    <path class="story-route-line" d="M 414 238 C 440 192, 472 144, 514 139"></path>
+                                    <g class="story-map-destination">
+                                        <circle class="story-map-pulse" cx="414" cy="238" r="13"></circle>
+                                        <circle class="story-map-dot" cx="414" cy="238" r="5"></circle>
+                                        <text x="390" y="270" text-anchor="end">ZIMBABWE</text>
+                                    </g>
+                                    <g class="story-map-destination">
+                                        <circle class="story-map-pulse" cx="514" cy="139" r="13"></circle>
+                                        <circle class="story-map-dot" cx="514" cy="139" r="5"></circle>
+                                        <text x="530" y="132">INDIA</text>
+                                    </g>
+                                </svg>
+                            </div>
+                            <figure class="story-campus-card">
+                                <img src="assets/manav-rachna-campus.png" alt="Campus view of Manav Rachna University" loading="lazy">
+                                <figcaption>
+                                    <span>My academic home in India</span>
+                                    <strong>Manav Rachna University</strong>
+                                </figcaption>
+                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </figure>
                         </div>
                     </div>
+                </div>
+
+                <div class="story-milestones" aria-label="Personal milestones">
+                    <article class="story-milestone glass-card">
+                        <span class="story-milestone-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
+                        <div>
+                            <p class="story-milestone-label">Origin</p>
+                            <h3>Zimbabwe</h3>
+                        </div>
+                        <span class="story-milestone-number" aria-hidden="true">01</span>
+                    </article>
+                    <article class="story-milestone glass-card">
+                        <span class="story-milestone-icon" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <div>
+                            <p class="story-milestone-label">Academic journey</p>
+                            <h3>MNB College <span>→</span> Manav Rachna University</h3>
+                        </div>
+                        <span class="story-milestone-number" aria-hidden="true">02</span>
+                    </article>
+                    <article class="story-milestone glass-card">
+                        <span class="story-milestone-icon" aria-hidden="true"><i class="fa-solid fa-microchip"></i></span>
+                        <div>
+                            <p class="story-milestone-label">Current focus</p>
+                            <h3>Artificial Intelligence &amp; Machine Learning</h3>
+                        </div>
+                        <span class="story-milestone-number" aria-hidden="true">03</span>
+                    </article>
                 </div>
             </div>
         </div>
 
         <!-- Education Section -->
-        <div class="about-education">
-            <div class="container">
-                <h2 class="about-section-title">EDUCATION</h2>
-                <div class="education-card glass-card">
-                    <div class="education-header">
-                        <h3>B.Tech — Computer Science & Engineering</h3>
-                        <p class="education-specialization">Specialization: Artificial Intelligence & Machine Learning</p>
-                    </div>
-                    <div class="education-footer">
-                        <p class="education-institution">Manav Rachna University</p>
-                    </div>
+        <div class="about-education" aria-labelledby="education-title">
+            <div class="container education-container">
+                <header class="education-heading">
+                    <p class="education-eyebrow"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Academic Journey</p>
+                    <h2 class="about-section-title" id="education-title">Education</h2>
+                    <p class="education-intro">A foundation in computer science, with a focus on artificial intelligence and machine learning.</p>
+                </header>
+
+                <div class="education-timeline" aria-label="Education timeline">
+                    <article class="education-timeline-item">
+                        <span class="education-timeline-marker" aria-hidden="true">
+                            <i class="fa-solid fa-building-columns"></i>
+                        </span>
+                        <div class="education-panel glass-card">
+                            <div class="education-panel-top">
+                                <span class="education-stage"><i class="fa-solid fa-circle" aria-hidden="true"></i> Current studies</span>
+                                <span class="education-period">Currently pursuing</span>
+                            </div>
+                            <div class="education-panel-heading">
+                                <span class="education-icon" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
+                                <div class="education-header">
+                                    <h3>B.Tech — Computer Science &amp; Engineering</h3>
+                                    <p class="education-specialization">Artificial Intelligence &amp; Machine Learning</p>
+                                </div>
+                            </div>
+                            <p class="education-institution"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Manav Rachna University, India</p>
+                        </div>
+                    </article>
+
+                    <article class="education-timeline-item">
+                        <span class="education-timeline-marker" aria-hidden="true">
+                            <i class="fa-solid fa-school"></i>
+                        </span>
+                        <div class="education-panel glass-card">
+                            <div class="education-panel-top">
+                                <span class="education-stage"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Previous education</span>
+                                <span class="education-period">2021–2024</span>
+                            </div>
+                            <div class="education-panel-heading">
+                                <span class="education-icon" aria-hidden="true"><i class="fa-solid fa-school"></i></span>
+                                <div class="education-header">
+                                    <h3>MNB College</h3>
+                                    <p class="education-specialization">Academic qualifications</p>
+                                </div>
+                            </div>
+                            <div class="education-qualifications">
+                                <article class="education-qualification-card glass-card">
+                                    <span class="education-qualification-icon" aria-hidden="true"><i class="fa-solid fa-award"></i></span>
+                                    <div>
+                                        <h4>O Level</h4>
+                                        <p>Completed 9 subjects</p>
+                                    </div>
+                                </article>
+                                <article class="education-qualification-card glass-card">
+                                    <span class="education-qualification-icon" aria-hidden="true"><i class="fa-solid fa-flask"></i></span>
+                                    <div>
+                                        <h4>A Level</h4>
+                                        <p>Science stream · 18 points</p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </article>
                 </div>
+
+                <section class="education-highlights" aria-labelledby="education-highlights-title">
+                    <div class="education-highlights-heading">
+                        <p class="education-eyebrow">Beyond the classroom</p>
+                        <h3 id="education-highlights-title">Academic Highlights</h3>
+                    </div>
+                    <div class="education-highlights-grid">
+                        <article class="education-highlight glass-card">
+                            <span class="education-highlight-icon" aria-hidden="true"><i class="fa-solid fa-award"></i></span>
+                            <h4>Full Scholarship</h4>
+                            <p>Awarded a full scholarship to pursue higher education in India.</p>
+                        </article>
+                        <article class="education-highlight glass-card">
+                            <span class="education-highlight-icon" aria-hidden="true"><i class="fa-solid fa-brain"></i></span>
+                            <h4>Artificial Intelligence</h4>
+                            <p>Developing knowledge and practical skills in AI and Machine Learning.</p>
+                        </article>
+                        <article class="education-highlight glass-card">
+                            <span class="education-highlight-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+                            <h4>Technical Development</h4>
+                            <p>Working on programming, software development and machine learning projects.</p>
+                        </article>
+                    </div>
+                </section>
             </div>
         </div>
 
@@ -335,6 +473,21 @@
                 <source src="assets/object-detection.mp4" type="video/mp4">
                 Your browser does not support the video tag.
             </video>
+        </div>
+    </section>
+
+    <section id="university-records" class="studio-section split-layout university-records-feature" style="border-top: none;">
+        <div class="studio-left">
+            <h4 class="hero-tag">PROJECT IN PROGRESS</h4>
+            <h2 class="serif-title">University<br>Records Database</h2>
+            <p class="hero-desc">A student record management system for organizing university student information and academic records. Explore the administrator login, dashboard, and student management screens.</p>
+            <div class="hero-btns">
+                <a href="university-records.html" class="btn flat-btn yellow-btn">View Projects in Progress</a>
+            </div>
+        </div>
+        <div class="studio-right">
+            <div class="curve-bg"></div>
+            <img src="assets/university-records-dashboard.png" alt="University Records Database administration dashboard" class="studio-portrait" loading="lazy">
         </div>
     </section>
 
